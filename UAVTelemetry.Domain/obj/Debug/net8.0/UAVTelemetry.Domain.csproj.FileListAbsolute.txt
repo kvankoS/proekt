@@ -1,0 +1,12 @@
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Domain\bin\Debug\net8.0\UAVTelemetry.Domain.deps.json
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Domain\bin\Debug\net8.0\UAVTelemetry.Domain.dll
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Domain\bin\Debug\net8.0\UAVTelemetry.Domain.pdb
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Domain\obj\Debug\net8.0\UAVTelemetry.Domain.csproj.AssemblyReference.cache
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Domain\obj\Debug\net8.0\UAVTelemetry.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Domain\obj\Debug\net8.0\UAVTelemetry.Domain.AssemblyInfoInputs.cache
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Domain\obj\Debug\net8.0\UAVTelemetry.Domain.AssemblyInfo.cs
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Domain\obj\Debug\net8.0\UAVTelemetry.Domain.csproj.CoreCompileInputs.cache
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Domain\obj\Debug\net8.0\UAVTelemetry.Domain.dll
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Domain\obj\Debug\net8.0\refint\UAVTelemetry.Domain.dll
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Domain\obj\Debug\net8.0\UAVTelemetry.Domain.pdb
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Domain\obj\Debug\net8.0\ref\UAVTelemetry.Domain.dll

@@ -1,0 +1,117 @@
+﻿@page "/sessions"
+@using System.Net.Http.Json
+@inject HttpClient Http
+
+<style>
+    .page-title {
+        margin-bottom: 30px;
+        padding-bottom: 15px;
+        border-bottom: 2px solid #667eea;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        background: white;
+        border-radius: 15px;
+        overflow: hidden;
+    }
+
+    th {
+        background: #f5f5f5;
+        padding: 15px;
+        text-align: left;
+    }
+
+    td {
+        padding: 12px 15px;
+        border-bottom: 1px solid #eee;
+    }
+
+    .refresh-btn {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        border: none;
+        padding: 8px 20px;
+        border-radius: 8px;
+        cursor: pointer;
+        margin-bottom: 20px;
+    }
+</style>
+
+<div style="max-width: 1200px; margin: 0 auto; padding: 20px;">
+    <div class="page-title">
+        <div style="display: flex; justify-content: space-between;">
+            <div>
+                <h3>История сессий</h3>
+                <p style="color: #666;">Сохранённые полёты</p>
+            </div>
+            <button class="refresh-btn" @onclick="LoadSessions">Обновить</button>
+        </div>
+    </div>
+
+    @if (_sessions == null)
+    {
+        <p>Загрузка...</p>
+    }
+    else if (_sessions.Count == 0)
+    {
+        <div style="text-align: center; padding: 50px;">
+            <p>Нет сохранённых сессий</p>
+        </div>
+    }
+    else
+    {
+        <table>
+            <thead>
+                <tr><th>Название</th><th>Начало</th><th>Окончание</th></tr>
+            </thead>
+            <tbody>
+                @foreach (var session in _sessions)
+                {
+                    <tr>
+                        <td>@session.Name</td>
+                        <td>@FormatDate(session.StartedAt)</td>
+                        <td>@(session.EndedAt.HasValue? FormatDate(session.EndedAt.Value) : "Активна")</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+</div>
+
+@code {
+    private List<SessionDto>? _sessions;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadSessions();
+    }
+
+    private string FormatDate(DateTime date)
+    {
+        return date.ToLocalTime().ToString("dd.MM.yyyy HH:mm:ss");
+    }
+
+    private async Task LoadSessions()
+    {
+        try
+        {
+            _sessions = await Http.GetFromJsonAsync<List<SessionDto>>("api/Sessions");
+            StateHasChanged();
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Ошибка: {ex.Message}");
+            _sessions = new List<SessionDto>();
+        }
+    }
+
+    public class SessionDto
+    {
+        public Guid Id { get; set; }
+        public string Name { get; set; } = "";
+        public DateTime StartedAt { get; set; }
+        public DateTime? EndedAt { get; set; }
+    }
+}

@@ -1,0 +1,147 @@
+﻿@page "/"
+
+<style>
+    .hero {
+        text-align: center;
+        padding: 60px 20px;
+        background: rgba(102, 126, 234, 0.1);
+        border-radius: 30px;
+        margin-bottom: 40px;
+        border: 1px solid rgba(102, 126, 234, 0.2);
+    }
+
+    .hero-icon {
+        font-size: 64px;
+    }
+
+    .hero-title {
+        font-size: 36px;
+        margin-top: 20px;
+        color: #818cf8;
+    }
+
+    .hero-subtitle {
+        color: #c0c0d0;
+        margin-top: 10px;
+        font-size: 18px;
+    }
+
+    .feature-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+    }
+
+    .feature-card {
+        background: #1a1a2e;
+        border: 1px solid rgba(102, 126, 234, 0.3);
+        border-radius: 20px;
+        padding: 40px;
+        text-align: center;
+        cursor: pointer;
+        transition: all 0.3s;
+    }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            border-color: #667eea;
+            background: rgba(102, 126, 234, 0.1);
+        }
+
+    .feature-icon {
+        font-size: 48px;
+        margin-bottom: 20px;
+    }
+
+    .feature-title {
+        font-size: 24px;
+        margin-bottom: 15px;
+        color: #f0f0f0;
+    }
+
+    .feature-desc {
+        color: #a0a0b0;
+        margin-bottom: 20px;
+    }
+
+    .stats-bar {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        margin-top: 40px;
+        flex-wrap: wrap;
+    }
+
+    .stat-item {
+        text-align: center;
+        padding: 20px 30px;
+        background: #1a1a2e;
+        border-radius: 15px;
+        border: 1px solid rgba(102, 126, 234, 0.3);
+        min-width: 140px;
+    }
+
+    .stat-number {
+        font-size: 28px;
+        font-weight: bold;
+        color: #818cf8;
+    }
+
+    .stat-label {
+        color: #a0a0b0;
+        margin-top: 5px;
+    }
+
+    .gradient-btn {
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        border: none;
+        color: white;
+        padding: 10px 24px;
+        border-radius: 25px;
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: bold;
+        display: inline-block;
+    }
+
+        .gradient-btn:hover {
+            opacity: 0.9;
+        }
+</style>
+
+<div class="hero">
+    <div class="hero-icon">🚁</div>
+    <h1 class="hero-title">UAV Telemetry System</h1>
+    <p class="hero-subtitle">Профессиональная система мониторинга БПЛА в реальном времени</p>
+
+    <div class="stats-bar">
+        <div class="stat-item">
+            <div class="stat-number">24/7</div>
+            <div class="stat-label">Мониторинг</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">Real-time</div>
+            <div class="stat-label">Реальное время</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">Cloud</div>
+            <div class="stat-label">Облачные технологии</div>
+        </div>
+    </div>
+</div>
+
+<div class="feature-grid">
+    <div class="feature-card" onclick="window.location.href='/live'">
+        <div class="feature-icon">📡</div>
+        <h3 class="feature-title">Live телеметрия</h3>
+        <p class="feature-desc">Высота, скорость, напряжение, качество сигнала в реальном времени</p>
+        <div class="gradient-btn">Перейти →</div>
+    </div>
+
+    <div class="feature-card" onclick="window.location.href='/sessions'">
+        <div class="feature-icon">📊</div>
+        <h3 class="feature-title">История сессий</h3>
+        <p class="feature-desc">Просмотр и анализ всех сохранённых полётов и записей</p>
+        <div class="gradient-btn">Перейти →</div>
+    </div>
+</div>

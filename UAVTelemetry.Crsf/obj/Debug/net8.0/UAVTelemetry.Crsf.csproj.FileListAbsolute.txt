@@ -1,0 +1,15 @@
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Crsf\bin\Debug\net8.0\UAVTelemetry.Crsf.deps.json
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Crsf\bin\Debug\net8.0\UAVTelemetry.Crsf.dll
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Crsf\bin\Debug\net8.0\UAVTelemetry.Crsf.pdb
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Crsf\bin\Debug\net8.0\UAVTelemetry.Domain.dll
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Crsf\bin\Debug\net8.0\UAVTelemetry.Domain.pdb
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Crsf\obj\Debug\net8.0\UAVTelemetry.Crsf.csproj.AssemblyReference.cache
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Crsf\obj\Debug\net8.0\UAVTelemetry.Crsf.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Crsf\obj\Debug\net8.0\UAVTelemetry.Crsf.AssemblyInfoInputs.cache
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Crsf\obj\Debug\net8.0\UAVTelemetry.Crsf.AssemblyInfo.cs
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Crsf\obj\Debug\net8.0\UAVTelemetry.Crsf.csproj.CoreCompileInputs.cache
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Crsf\obj\Debug\net8.0\UAVTelem.83883FEF.Up2Date
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Crsf\obj\Debug\net8.0\UAVTelemetry.Crsf.dll
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Crsf\obj\Debug\net8.0\refint\UAVTelemetry.Crsf.dll
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Crsf\obj\Debug\net8.0\UAVTelemetry.Crsf.pdb
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Crsf\obj\Debug\net8.0\ref\UAVTelemetry.Crsf.dll

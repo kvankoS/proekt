@@ -1,0 +1,11 @@
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Shared\bin\Debug\net8.0\UAVTelemetry.Shared.deps.json
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Shared\bin\Debug\net8.0\UAVTelemetry.Shared.dll
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Shared\bin\Debug\net8.0\UAVTelemetry.Shared.pdb
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Shared\obj\Debug\net8.0\UAVTelemetry.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Shared\obj\Debug\net8.0\UAVTelemetry.Shared.AssemblyInfoInputs.cache
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Shared\obj\Debug\net8.0\UAVTelemetry.Shared.AssemblyInfo.cs
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Shared\obj\Debug\net8.0\UAVTelemetry.Shared.csproj.CoreCompileInputs.cache
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Shared\obj\Debug\net8.0\UAVTelemetry.Shared.dll
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Shared\obj\Debug\net8.0\refint\UAVTelemetry.Shared.dll
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Shared\obj\Debug\net8.0\UAVTelemetry.Shared.pdb
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Shared\obj\Debug\net8.0\ref\UAVTelemetry.Shared.dll

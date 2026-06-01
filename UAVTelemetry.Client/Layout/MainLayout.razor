@@ -1,0 +1,58 @@
+﻿@inherits LayoutComponentBase
+
+<style>
+    /* Убираем все эффекты наведения */
+    .nav-links a,
+    .nav-links a:hover,
+    .nav-links a:active,
+    .nav-links a:focus {
+        color: #aaaaaa !important;
+        background-color: transparent !important;
+        text-decoration: none !important;
+        border-bottom: none !important;
+    }
+
+    .navbar-custom {
+        background: #0a0a0f !important;
+        padding: 15px 30px !important;
+        border-bottom: 2px solid #667eea !important;
+        display: flex !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+        flex-wrap: wrap !important;
+    }
+
+    .logo-custom {
+        font-size: 24px !important;
+        font-weight: bold !important;
+        color: #818cf8 !important;
+    }
+
+    .nav-links {
+        display: flex !important;
+        gap: 30px !important;
+    }
+
+        .nav-links a {
+            color: #aaaaaa !important;
+            text-decoration: none !important;
+            font-weight: 500 !important;
+        }
+</style>
+
+<div class="navbar-custom">
+    <div class="logo-custom">🚁 UAV Telemetry</div>
+    <div class="nav-links">
+        <a href="/">Главная</a>
+        <a href="/live">Live телеметрия</a>
+        <a href="/sessions">История сессий</a>
+    </div>
+</div>
+
+<div style="min-height: calc(100vh - 200px); padding: 20px; max-width: 1400px; margin: 0 auto;">
+    @Body
+</div>
+
+<div style="text-align: center; padding: 30px; color: #5a5a70; border-top: 1px solid rgba(255,255,255,0.1); margin-top: 50px;">
+    <p>© 2025 UAV Telemetry System | Мониторинг БПЛА в реальном времени</p>
+</div>

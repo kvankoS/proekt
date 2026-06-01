@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UAV Telemetry System</title>
+    <base href="/" />
+    <link href="css/app.css" rel="stylesheet" />
+    <style>
+        /* Красивый спиннер загрузки */
+        .loading-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #0f0f1a 0%, #1a1a2e 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            flex-direction: column;
+        }
+
+        .spinner {
+            width: 60px;
+            height: 60px;
+            border: 4px solid rgba(102, 126, 234, 0.2);
+            border-top: 4px solid #667eea;
+            border-right: 4px solid #764ba2;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        .loading-text {
+            margin-top: 20px;
+            color: #818cf8;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 16px;
+            letter-spacing: 2px;
+        }
+
+        .loading-dots {
+            display: inline-flex;
+            gap: 4px;
+        }
+
+            .loading-dots span {
+                width: 6px;
+                height: 6px;
+                background: #667eea;
+                border-radius: 50%;
+                animation: bounce 1.4s ease-in-out infinite;
+            }
+
+                .loading-dots span:nth-child(1) {
+                    animation-delay: 0s;
+                }
+
+                .loading-dots span:nth-child(2) {
+                    animation-delay: 0.2s;
+                }
+
+                .loading-dots span:nth-child(3) {
+                    animation-delay: 0.4s;
+                }
+
+        @keyframes bounce {
+            0%, 60%, 100% {
+                transform: translateY(0);
+                opacity: 0.3;
+            }
+
+            30% {
+                transform: translateY(-10px);
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="app">
+        <!-- Красивый спиннер загрузки -->
+        <div class="loading-container" id="blazor-loading">
+            <div class="spinner"></div>
+            <div class="loading-text">
+                Загрузка UAV Telemetry
+                <div class="loading-dots">
+                    <span>.</span><span>.</span><span>.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="blazor-error-ui" style="display: none;">
+        An unhandled error has occurred.
+        <a href="" class="reload">Reload</a>
+        <a class="dismiss">🗙</a>
+    </div>
+
+    <script src="_framework/blazor.webassembly.js"></script>
+
+    <script>
+        // Скрываем спиннер после загрузки
+        window.addEventListener('load', function () {
+            var loading = document.getElementById('blazor-loading');
+            if (loading) {
+                setTimeout(function () {
+                    loading.style.opacity = '0';
+                    setTimeout(function () {
+                        loading.style.display = 'none';
+                    }, 300);
+                }, 500);
+            }
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,17 @@
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Application\bin\Debug\net8.0\UAVTelemetry.Application.deps.json
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Application\bin\Debug\net8.0\UAVTelemetry.Application.dll
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Application\bin\Debug\net8.0\UAVTelemetry.Application.pdb
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Application\bin\Debug\net8.0\UAVTelemetry.Domain.dll
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Application\bin\Debug\net8.0\UAVTelemetry.Shared.dll
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Application\bin\Debug\net8.0\UAVTelemetry.Domain.pdb
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Application\bin\Debug\net8.0\UAVTelemetry.Shared.pdb
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Application\obj\Debug\net8.0\UAVTelemetry.Application.csproj.AssemblyReference.cache
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Application\obj\Debug\net8.0\UAVTelemetry.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Application\obj\Debug\net8.0\UAVTelemetry.Application.AssemblyInfoInputs.cache
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Application\obj\Debug\net8.0\UAVTelemetry.Application.AssemblyInfo.cs
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Application\obj\Debug\net8.0\UAVTelemetry.Application.csproj.CoreCompileInputs.cache
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Application\obj\Debug\net8.0\UAVTelem.AC0E4906.Up2Date
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Application\obj\Debug\net8.0\UAVTelemetry.Application.dll
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Application\obj\Debug\net8.0\refint\UAVTelemetry.Application.dll
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Application\obj\Debug\net8.0\UAVTelemetry.Application.pdb
+C:\Users\sokra\source\repos\UAVTelemetry\UAVTelemetry.Application\obj\Debug\net8.0\ref\UAVTelemetry.Application.dll

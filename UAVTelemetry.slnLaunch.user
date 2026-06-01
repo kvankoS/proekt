@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "UAVTelemetry.Api\\UAVTelemetry.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "UAVTelemetry.Client\\UAVTelemetry.Client.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
